@@ -1,17 +1,14 @@
-name: Build and deploy
+name: Deploy booking service
 
 on:
-  push:
-    paths-ignore:
-      - '**.md'
-    branches:
-      - master
-  pull_request:
-    paths-ignore:
-      - '**.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
 
     steps:
