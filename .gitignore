@@ -38,3 +38,12 @@ out/
 
 ### Kotlin ###
 .kotlin
+# Local environment and editors
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
